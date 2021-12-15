@@ -8,6 +8,13 @@ This endpoint for sorting about paragraf or word
 |-----------|-----------|-----------|---------------|
 |Sorting|POST|`/api/sorting`| this endpoint for sorting
 
+### cURL 
+````
+curl --location --request POST 'localhost:8080/api/sorting' \
+--form 'paragraf="&8You can use the Duplicate ()&%^&property to pick up the settings of all the properties of a duplicated ParagraphFormat object.
+	"'
+````
+
 ### Authorization
 this endpoint no auth
 
